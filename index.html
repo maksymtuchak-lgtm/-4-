@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №4 - Динамічні вебдодатки</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Chart.js (если нужно) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Динамічні вебдодатки</h1>
+        <button id="theme-toggle">Перемкнути тему</button>
+    </header>
+    <main>
+        <section id="form-section">
+            <h2>Форма користувача</h2>
+            <form id="user-form">
+                <input type="text" id="user-name" placeholder="Введіть ім'я" required>
+                <button type="submit">Відправити</button>
+            </form>
+        </section>
+        <section id="search-section">
+            <h2>Пошук користувачів</h2>
+            <input type="text" id="search-input" placeholder="Пошук за ім'ям...">
+        </section>
+        <section id="gallery-section">
+            <h2>Наші користувачі</h2>
+            <div id="loader" class="loader">Завантаження...</div>
+            <div id="gallery" class="gallery"></div>
+        </section>
+        <section id="slider-section">
+            <h2>Слайдер</h2>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <!-- Slides will be added dynamically -->
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+        <section id="chart-section">
+            <h2>Графік статистики</h2>
+            <canvas id="myChart"></canvas>
+        </section>
+    </main>
+    <footer>
+        <div id="weather-widget">Завантаження погоди...</div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>
